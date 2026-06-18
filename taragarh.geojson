@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Taragarh",
+    "name_sub": "Garh Bitli ▲ 870m",
+    "name_note": "c. 1135 CE",
+    "type": "hill_fort"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      74.6174242,
+      26.4419886
+    ]
+  }
+}
